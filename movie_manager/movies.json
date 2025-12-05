@@ -1,0 +1,66 @@
+[
+  {
+    "title": "Interstellar",
+    "genre": "Sci-Fi",
+    "year": 2014,
+    "rating": 4.8,
+    "notes": "filmnya seru alurnya bagyus, karakter baagus dan soundtrack nya kerenn woi",
+    "poster_path": "C:/Users/Hp/OneDrive/Pictures/446c519155720379f706e0eb040cb205.jpg"
+  },
+  {
+    "title": "Spirited Away",
+    "genre": "Animation",
+    "year": 2001,
+    "rating": 4.8,
+    "notes": "keren pol vibe-nya magis abis! Nonton ini berasa diajak nyelam ke dunia lain yang super aesthetic dan mind-blowing. Wajib tonton sih!",
+    "poster_path": "C:/Users/Hp/OneDrive/문서/MV5BNTEyNmEwOWUtYzkyOC00ZTQ4LTllZmUtMjk0Y2YwOGUzYjRiXkEyXkFqcGc@._V1_.jpg"
+  },
+  {
+    "title": "Parasite",
+    "genre": "Thriller",
+    "year": 2019,
+    "rating": 4.7,
+    "notes": "film ini keren luar biasaaaaa, penuh moral dan juga lucu, endingya plotwist",
+    "poster_path": "C:/Users/Hp/OneDrive/문서/parasite.jpg"
+  },
+  {
+    "title": "Merah Putih one for all",
+    "genre": "komedi",
+    "year": 2025,
+    "rating": 0.3,
+    "notes": "film ga jelas, grafik burik, ceritanya ga jelas",
+    "poster_path": "C:/Users/Hp/OneDrive/문서/film-animasi-merah-putih-one-for-all-1754875119246_11.jpeg"
+  },
+  {
+    "title": "IT",
+    "genre": "horor",
+    "year": 2017,
+    "rating": 4.4,
+    "notes": "filmnya serem, karakter protagonisnya nya yaitu penywise bagus banget aktingnya, ceritanya pun bagus",
+    "poster_path": "C:/Users/Hp/OneDrive/문서/635a3325bab9147c2a26d673-poster-stop-online-it-movie.jpg"
+  },
+  {
+    "title": "The Shawnshank Redemption",
+    "genre": "Drama Kriminal",
+    "year": 1994,
+    "rating": 5.0,
+    "notes": "film masterpice dengan rating tertinggi sepanjang masa bagusssssssssssssssssssssssss endingnya plotwisttt",
+    "poster_path": "C:/Users/Hp/OneDrive/문서/ShawshankRedemptionMoviePoster.jpg"
+  },
+  {
+    "title": "Scarface",
+    "genre": "Fiksi Kriminal",
+    "year": 1983,
+    "rating": 4.9,
+    "notes": "pemeran utama nya el pacino aktor favorit ceritanya seru dan juga actionnya, penuh pesan moral di film ini ketika manusia diberi kekayaan akah berubah",
+    "poster_path": "C:/Users/Hp/OneDrive/문서/71wr6ah15sL.jpg"
+  },
+  {
+    "title": "The conjuring 1",
+    "genre": "Horor",
+    "year": 2013,
+    "rating": 4.0,
+    "notes": "film horor paling serem menurutku",
+    "poster_path": "C:/Users/Hp/OneDrive/문서/5147F62RsML._AC_UF1000,1000_QL80_.jpg"
+  }
+]
